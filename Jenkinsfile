@@ -37,7 +37,7 @@ pipeline{
         
                 stage("Update Image"){
                         steps{
-                                sh 'docker set image deployment app1 app-5=firstnamelastname4435/app-5:${BUILD_NUMBER}'
+                                sh 'kubectl set image deployment app1 app-5=firstnamelastname4435/app-5:${BUILD_NUMBER}'
                         }
                 }
         }
